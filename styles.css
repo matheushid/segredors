@@ -1,0 +1,125 @@
+body {
+    font-family: 'Dancing Script', cursive; /* Fonte romântica */
+    background: linear-gradient(to bottom, #ffcccc, #ffe6e6);
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden; /* Evita scroll horizontal */
+    scroll-behavior: smooth; /* Rolagem suave */
+}
+
+body::before {
+    content: "❤️";
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 200px;
+    opacity: 0.1;
+    z-index: -1;
+}
+
+.pagina {
+    height: 100vh; /* Cada seção ocupa a tela cheia */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    max-width: 90%;
+}
+
+.destaque {
+    color: #d63384; /* Cor de destaque */
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+.subtexto {
+    color: #666; /* Cor diferente para subtexto */
+    font-size: 1.2em;
+    margin-top: 10px;
+}
+
+.celebracao {
+    color: #d63384;
+    font-size: 3em;
+}
+
+.fotos {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.polaroid {
+    width: 150px;
+    height: auto;
+    border: 10px solid white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transform: rotate(-5deg); /* Inclinação leve para parecer polaroid */
+    margin: 10px;
+}
+
+.polaroid:nth-child(2) {
+    transform: rotate(5deg); /* Inclinação oposta para a segunda */
+}
+
+.buttons {
+    margin-top: 20px;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 1.2em;
+    margin: 0 10px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.3s;
+    font-family: 'Dancing Script', cursive;
+}
+
+#sim {
+    background: #28a745;
+    color: white;
+}
+
+#sim:hover {
+    background: #218838;
+}
+
+#nao {
+    background: #dc3545;
+    color: white;
+    position: relative;
+}
+
+#nao:hover {
+    background: #c82333;
+}
+
+.hidden {
+    display: none; /* Esconde a seção 5 inicialmente */
+}
+
+/* Responsividade para mobile */
+@media (max-width: 768px) {
+    .polaroid {
+        width: 120px;
+    }
+    .destaque {
+        font-size: 1.8em;
+    }
+    .celebracao {
+        font-size: 2.5em;
+    }
+}
